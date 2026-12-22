@@ -14,3 +14,8 @@ won 8/8). Final tag is 93 characters. main.py writes it to
 Usage: model Muse Spark; builder session plus two blind-judge subagent
 sessions; token usage rows are attached to the transcript bundle via the
 muse-usage file at bundle time.
+
+Revision (editor pass, 2026-12-22): re-read main.py and README.md after
+the first commit, verified the entry is exactly 93 characters, one line, no trailing newline,
+and confirmed the three live make.fun badges and the About homepage/topics.
+Entry unchanged.
