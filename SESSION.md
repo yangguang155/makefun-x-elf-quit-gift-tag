@@ -19,3 +19,7 @@ Revision (editor pass, 2026-12-22): re-read main.py and README.md after
 the first commit, verified the entry is exactly 93 characters, one line, no trailing newline,
 and confirmed the three live make.fun badges and the About homepage/topics.
 Entry unchanged.
+
+Revision 2 (builder verification, 2026-12-22): re-read main.py, README.md,
+and SESSION.md; verified by importing main.py that ENTRY is 93 characters,
+one line, within the 1-120 character gate. Entry unchanged.
